@@ -45,9 +45,9 @@ logger:
   level: DEBUG
 
 # External components
-external_components:
-  - source: github://kvj/esphome@jd9365_gsl3680
-    components: [gsl3680]
+# external_components:
+#   - source: github://kvj/esphome@jd9365_gsl3680
+#     components: [gsl3680]
 
 # Power management
 esp_ldo:
@@ -83,8 +83,9 @@ i2c:
 
 # Touchscreen
 touchscreen:
-  - platform: gsl3680
+  - platform: gsl3670
     id: my_touchscreen
+    model: GUITION-JC8012P4A1
     reset_pin: GPIO22
     interrupt_pin: GPIO21
     transform:
